@@ -182,11 +182,11 @@ export default function StudentDashboard() {
                 value={mood}
                 onChange={(e) => setMood(e.target.value)}
               >
-                <option>Great 😄</option>
-                <option>Okay 🙂</option>
-                <option>Neutral 😐</option>
-                <option>Stressed 😟</option>
-                <option>Low 😔</option>
+                <option>Great </option>
+                <option>Okay </option>
+                <option>Neutral </option>
+                <option>Stressed </option>
+                <option>Low </option>
               </select>
               <button className="cta-button w-1/2">Save Mood</button>
             </form>
